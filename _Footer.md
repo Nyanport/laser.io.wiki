@@ -1,7 +1,7 @@
 							
 # SUPPORTERS 
 							
-Duckbox_boy (Lincoln Duck)
+[Duckbox_boy](https://openprocessing.org/user/302114) (Lincoln Duck)
 
 Devangee
 
@@ -19,6 +19,7 @@ diep.io
 CODER: Max Parry
 
 DESIGNERS: Max Parry, Yukiharu Asahi, Lincoln Duck, Luke Hawkins
+
 ORIGINAL CREATOR AND ORIGINAL IDEA: Max Parry
 
 ## Created by Import/Nyanport Studios Productions in 2021.
