@@ -4,7 +4,7 @@ Hello, do you want to know more about laser.io?
 
 Well, if you do you've gone to the right website!
 
-This site is an **_official_** documentation for laser.io! It includes [easter eggs](https://github.com/BuggemDeveloper/laser.io/wiki/Easter-eggs), all tanks, updates, and more!
+This site is an **_official_** documentation for laser.io! It includes [easter eggs](https://github.com/BuggemDeveloper/laser.io/wiki/Easter-eggs), [all tanks](https://github.com/BuggemDeveloper/laser.io/wiki/Tanks), updates, and more!
 
 Ok, so the first thing you need to know is laser.io's site isn't actually laser.io
 It's https://openprocessing.org/sketch/1370168 at the moment.
