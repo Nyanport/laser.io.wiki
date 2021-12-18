@@ -10,3 +10,7 @@ Ok, so the first thing you need to know is laser.io's site isn't actually laser.
 It's https://openprocessing.org/sketch/1370168 at the moment.
 
 Now, check out some of the most common pages!
+
+## Release date
+
+### November 28th, 2021 
