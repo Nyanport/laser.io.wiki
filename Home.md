@@ -11,6 +11,14 @@ It's https://openprocessing.org/sketch/1370168 at the moment.
 
 Now, check out some of the most common pages!
 
+## Pages
+
+### • [Easter eggs](https://github.com/BuggemDeveloper/laser.io/wiki/Easter-eggs)
+
+### • [Tanks](https://github.com/BuggemDeveloper/laser.io/wiki/Tanks)
+
+### • [Updates](https://github.com/BuggemDeveloper/laser.io/wiki/Updates)
+
 ## Release date
 
 ### November 28th, 2021 
