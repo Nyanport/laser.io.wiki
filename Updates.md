@@ -8,8 +8,4 @@ On the game's initial release on November 28th, 2021, it was called "Multiplayer
 
 In this update, it was a 1 person indie game which was a clone of another game. Now it's had so many more people working on it and contributing.
 
-I fixed like a LOT of these bugs in this update. I can't list all of them.
-
-I also changed the tanks to squares.
-
-Don't worry our next update is coming soon!
+I fixed like a LOT of these bugs in this update. I can't list all of them. Now, the thing I realised about the game was that you could just teleport. TELEPORT TO YOUR MOUSE. I THOUGHT this was the worst game design available. I changed it so you float gently to your mouse. I liked those physics so much more than the old physics (teleportation). Then I showed some friends the game design. They thought it was great! So they helped me with my project and that's how it went from being a 1-man project to a 10-human project!
