@@ -1,5 +1,5 @@
 							
-SUPPORTERS 
+# SUPPORTERS 
 							
 Duckbox_boy (Lincoln Duck)
 
@@ -13,7 +13,7 @@ All my hearters and views for this project and the followers for this account.
 
 diep.io
 
-CREATORS
+# CREATORS
 
 
 CODER: Max Parry
@@ -23,7 +23,7 @@ ORIGINAL CREATOR AND ORIGINAL IDEA: Max Parry
 Created by Import/Nyanport Studios Productions in 2021.
 
 
-BORING LEGAL STUFF
+# BORING LEGAL STUFF
 
 
 You can distribute this game wherever you want, copy the game wherever you want but NOT modify the game whenever you want.
