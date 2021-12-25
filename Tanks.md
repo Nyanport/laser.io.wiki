@@ -2,7 +2,7 @@
 
 ## Regular classes
 
-### Basic
+## Basic
 
 Commonly referred to as "Tank" or "Basic tank", the Basic tank has 100 health and deals a ridiculous 0.1 bullet damage.
 Basic regenerates at an sloth speed of 0.0001 per frame. Therefore it regenerates a TINY amount of health per 5 minutes.
