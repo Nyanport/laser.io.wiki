@@ -26,6 +26,9 @@ Damage type: shooting.
 
 ![Basic (0.1 release)](https://openprocessing-usercontent.s3.amazonaws.com/files/user226208/visual1370168/h4a7e5debda89a02d06a4601b6ba1ae7e/multiplayer.gif)
 
+Basic (0.1 release)
+
+
 ## Secret classes
 
 No secret classes have been added as of 0.8.8 due to basic being the only tank currently.
