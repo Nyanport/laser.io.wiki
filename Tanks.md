@@ -9,6 +9,8 @@ Basic regenerates at an sloth speed of 0.0001 per frame. Therefore it regenerate
 
 Basic was the first tank added to laser.io. It is still the ONLY TANK in laser.io as of update 0.8.8.
 
+Basic used to be a triangle in the early stage of game but we had to remove it because of a bug.
+
 ### Basic tiers
 
 Health: 100
@@ -18,6 +20,11 @@ Regeneration per frame: 0.0001
 Damage: 0.1
 
 Damage type: shooting.
+
+
+### Images
+
+![Basic (0.1 release)](https://openprocessing-usercontent.s3.amazonaws.com/files/user226208/visual1370168/h4a7e5debda89a02d06a4601b6ba1ae7e/multiplayer.gif)
 
 ## Secret classes
 
