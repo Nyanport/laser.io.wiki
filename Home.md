@@ -22,3 +22,13 @@ Now, check out some of the most common pages!
 ## Release date
 
 ### November 28th, 2021 
+
+## At Nyanport Studios, we are a free-games organisation!
+### This means you don't:
+### • Have to pay for add-ons or skins.
+### • Pay us any money!
+### • Watch evil ads for ages!
+### • Download the game (I personally hate downloading games)
+### This means you do:
+### • Have to accept Terms and Conditions (duh duh duh)
+### • Play fairly (please don't hack)
