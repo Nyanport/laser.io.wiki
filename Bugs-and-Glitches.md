@@ -3,7 +3,7 @@
 ## Shooting bug - 0.8.5
 
 
-The shooting bug was critical bug that effects collision and how lasers appear on screen. It was deleted in update 0.8.51. They went through avariety of glitchy stages.. all different.
+The shooting bug was critical bug that effects collision and how lasers appear on screen. It was deleted in update 0.8.51. They went through a variety of glitchy stages.. all different.
 
 ## Infinite EXP - 0.8.85
 
