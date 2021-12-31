@@ -16,11 +16,11 @@ diep.io
 # CREATORS
 
 
-CODER: Max Parry
+CODER: [Max Parry](https://openprocessing.org/user/226208)
 
-DESIGNERS: Max Parry, Yukiharu Asahi, Lincoln Duck, Luke Hawkins, Emmanuel Lee
+DESIGNERS: [Max Parry](https://openprocessing.org/user/226208), Yukiharu Asahi, [Lincoln Duck](https://openprocessing.org/user/302114), Luke Hawkins, Emmanuel Lee
 
-ORIGINAL CREATOR AND ORIGINAL IDEA: Max Parry
+ORIGINAL CREATOR AND ORIGINAL IDEA: [Max Parry](https://openprocessing.org/user/226208)
 
 ## Created by Import/Nyanport Studios Productions in 2021.
 
