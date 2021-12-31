@@ -18,7 +18,7 @@ diep.io
 
 CODER: Max Parry
 
-DESIGNERS: Max Parry, Yukiharu Asahi, Lincoln Duck, Luke Hawkins
+DESIGNERS: Max Parry, Yukiharu Asahi, Lincoln Duck, Luke Hawkins, Emmanuel Lee
 
 ORIGINAL CREATOR AND ORIGINAL IDEA: Max Parry
 
