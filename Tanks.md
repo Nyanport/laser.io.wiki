@@ -7,7 +7,7 @@
 Commonly referred to as "Tank" or "Basic tank", the Basic tank has 100 health and deals a ridiculous 0.1 bullet damage (5 damage to shapes).
 Basic regenerates at an sloth speed of 0.0001 per frame. Therefore it regenerates a TINY amount of health per 5 minutes.
 
-Basic was the first tank added to laser.io. It is still the ONLY TANK in laser.io as of update 0.8.8.
+Basic was the first tank added to laser.io. It used to be the ONLY TANK in laser.io as of update 0.8.8.
 
 Basic used to be a triangle in the early stage of game but we had to remove it because of a bug.
 
@@ -19,6 +19,8 @@ Regeneration per frame: 0.0001
 
 Damage: 0.1
 
+Shape damage: 5
+
 Damage type: shooting.
 
 
@@ -27,6 +29,87 @@ Damage type: shooting.
 ![Basic (0.1 release)](https://openprocessing-usercontent.s3.amazonaws.com/files/user226208/visual1370168/h4a7e5debda89a02d06a4601b6ba1ae7e/multiplayer.gif)
 
 Basic (0.1 release)
+
+## Flank
+
+The second tank added to laser.io, flank has 3 boosters. Each booster is 1 third of the tanks width.
+
+The flank was inspired by arras.io's "Flank Guard", which looks the same as flank.
+
+### Flank tiers
+
+Health: 200
+
+
+### Barrels
+### Barrel 1 (0 degrees)
+
+Damage: 0.1
+
+Shape damage: 10
+
+Damage type: shooting
+
+### Barrel 2 (120 degrees)
+
+Damage: 1
+
+Shape damage: 10
+
+Damage type: shooting
+
+### Barrel 3 (240 degrees)
+
+Damage: 1
+
+Shape damage: 10
+
+Damage type: shooting
+
+
+## Twin
+
+The twin has 2 barrels, each only 2 degrees apart. They both deal 2 damage, and 5 shape damage.
+
+### Twin tiers
+
+Health: 175
+
+
+### Barrels
+### Barrel 1 (359 degrees)
+
+Damage: 2
+
+Shape damage: 5
+
+Damage type: shooting
+
+### Barrel 2 (1 degrees)
+
+Damage: 2
+
+Shape damage: 5
+
+Damage type: shooting
+
+## Sniper
+
+If you are good at using basic, you should use sniper!
+
+Its a new and improved version of basic with balanced abilities all-round!
+
+### Sniper tiers
+
+Health: 150
+
+Regeneration per frame: 0.0001
+
+Damage: 5
+
+Shape damage: 5
+
+Damage type: shooting.
 
 
 ## Secret classes
