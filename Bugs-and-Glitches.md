@@ -19,9 +19,7 @@ The a is null error is called something else in Chrome, and it happens during a 
 
 This bug is extremely serious, for cancelling the prompt could result in losing all your progress and having to wait for a fixed version to be released.
 
-## Off-screen shoot
 
-Lasers off the targeted players screen would despawn immediately. This was fixed by controlling the arena size.
 
 ## Spectator Shapes - 0.8.85
 
