@@ -114,4 +114,27 @@ Damage type: shooting.
 
 ## Secret classes
 
-No secret classes have been added as of 0.8.8 due to basic being the only tank currently.
+No secret classes have been added as of 0.8.8 due to basic being the only tank then.
+There still aren't any...
+
+## Bosses
+
+## The Fallen Basic
+
+The Fallen Basic can kill any basic,
+but it has 1/2 of the health of a basic.
+
+
+## The Fallen Basic Tiers
+
+WANTED: Dead or Alive
+
+Wanted for: Causing memory leak.
+
+Damage: 100
+
+Health: 50
+
+## The Fallen Basic Bugs
+
+The Fallen Basic is responsible for the major bug (Memory leak) [MemB00](https://github.com/BuggemDeveloper/laser.io/wiki/Bugs-and-Glitches#memb00-memory-leak---089)
