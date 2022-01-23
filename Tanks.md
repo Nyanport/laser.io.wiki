@@ -129,7 +129,7 @@ but it has 1/2 of the health of a basic.
 
 WANTED: Dead or Alive
 
-Wanted for: Causing memory leak.
+Wanted for: Causing the memory leak [MemB00](https://github.com/BuggemDeveloper/laser.io/wiki/Bugs-and-Glitches#memb00-memory-leak---089).
 
 Damage: 100
 
