@@ -13,12 +13,15 @@ The Infinite EXP occurred after defeating a shape. After defeating the shape, yo
 
 The pop-up bug occurred through a lot of updates. Users could get spam pop-ups of one thing again and again and again. They could also get the error "a is null" in Firefox and a similar log in chrome.
 
-## A is null
+## A is null/A is undefined
 
-The a is null error is called something else in Chrome, and it happens during a pop-up message when the user denies the prompt.
+The a is null/undefined error is called something else in Chrome, and it could happen during a pop-up message when the user denies the prompt.
 
 This bug is extremely serious, for cancelling the prompt could result in losing all your progress and having to wait for a fixed version to be released.
 
+In technical words:
+
+### **_Some JSON value is null or undefined._**
 
 
 ## Spectator Shapes - 0.8.85
@@ -27,7 +30,7 @@ The shape system in 0.8.85 had many bugs. One of these was created due to the "s
 
 The shape system works like this. Every tank has their own shapes. So while in the spectator easter egg, players don't send data to the server, but they do send data to themselves, so, if the spectator 'owned' the shape that he was shooting he would be allowed to cause damage to it. We, however, fixed this bug in 0.8.86.
 
-## SS001 - November 30th, 2021
+## SS001-30N21 - November 30th, 2021
 
 Join the game, load everything up and........
 
@@ -44,7 +47,7 @@ This bug occurred in an test run of the InDev version of the game (by us)!
 The code was stressing out the server, resulting with me accidentally launching a DDOS attack to my own server!
 How stupid can I get??
 
-## AmazonSux (SS002)* - December
+## AmazonSux (SS002-D21)* - December 2021
 
 This bug is extremely well titled.
 The nitwits at Amazon let the AWS servers shutdown 3 times in the same month, one of which effected me from coding at all.
