@@ -137,4 +137,4 @@ Health: 50
 
 ## The Fallen Basic Bugs
 
-The Fallen Basic is responsible for the major bug (Memory leak) [MemB00](https://github.com/BuggemDeveloper/laser.io/wiki/Bugs-and-Glitches#memb00-memory-leak---089)
+The Fallen Basic is responsible for the major bug (Memory leak) [MemB00](https://github.com/BuggemDeveloper/laser.io/wiki/Bugs-and-Glitches#memb00-memory-leak---089). [MemB00](https://github.com/BuggemDeveloper/laser.io/wiki/Bugs-and-Glitches#memb00-memory-leak---089) made the game get laggier and glitchier the more you played it.
