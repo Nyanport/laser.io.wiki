@@ -26,3 +26,34 @@ This bug is extremely serious, for cancelling the prompt could result in losing 
 The shape system in 0.8.85 had many bugs. One of these was created due to the "spectator" easter egg.
 
 The shape system works like this. Every tank has their own shapes. So while in the spectator easter egg, players don't send data to the server, but they do send data to themselves, so, if the spectator 'owned' the shape that he was shooting he would be allowed to cause damage to it. We, however, fixed this bug in 0.8.86.
+
+## SS001 - November 30th, 2021
+
+Join the game, load everything up and........
+
+BOOM!
+
+Nothing happpens.
+
+No player.
+
+No lasers.
+
+This bug occurred in an test run of the InDev version of the game (by us)!
+
+The code was stressing out the server, resulting with me accidentally launching a DDOS attack to my own server!
+How stupid can I get??
+
+## AmazonSux (SS002)* - December
+
+This bug is extremely well titled.
+The nitwits at Amazon let the AWS servers shutdown 3 times in the same month, one of which effected me from coding at all.
+
+_**Remember that if you ever have a choice between Amazon AWS and Cloudflare, choose Cloudflare because AMAZON SUCKS!!!!!!**_
+
+
+*I have officially found some people who are stupider than me for causing the bug SS001.
+## MemB00 (Memory Leak) - 0.8.9
+
+MemR00 is the codename for the FIRST memory leak that occured with bosses.
+Bosses will crash the game after a while. The bosses kept on getting added to your systems memory again and again and again and the memory was never erased.
