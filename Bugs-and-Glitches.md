@@ -60,3 +60,7 @@ _**Remember that if you ever have a choice between Amazon AWS and Cloudflare, ch
 
 MemR00 is the codename for the FIRST memory leak that occured with bosses.
 Bosses will crash the game after a while. The bosses kept on getting added to your systems memory again and again and again and the memory was never erased.
+
+## Boss rotation turned into integer 0.8.9
+
+Boss rotation was not exactly precise --- it used integers and we wanted it to use decimals. So we did.
