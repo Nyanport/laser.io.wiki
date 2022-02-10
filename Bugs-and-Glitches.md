@@ -56,10 +56,21 @@ _**Remember that if you ever have a choice between Amazon AWS and Cloudflare, ch
 
 
 *I have officially found some people who are stupider than me for causing the bug SS001.
+
+## Ohcrapnotagain (SS003-10F22) - 10 Feb, 4:30 - 4:33pm, 2022
+
+If you add spaces between the name of this bug, you'll get a sentence describing exactly how I felt when my internet got cut off.
+
+I thought this was going to go on for around 30 minutes but luckily it ended only after 30/10 minutes which is extremely lucky, especially for me.
+
 ## MemB00 (Memory Leak) - 0.8.9
 
-MemR00 is the codename for the FIRST memory leak that occured with bosses.
+MemB00 is the codename for the FIRST memory leak that occured with bosses.
 Bosses will crash the game after a while. The bosses kept on getting added to your systems memory again and again and again and the memory was never erased.
+
+## MemrE-3 (Memory Leak series) - 1st one created as early as 0.1!
+
+3 memory leaks that were fixed because RAM stored dead players, shapes, and bosses that weren't playing/alive anymore.
 
 ## Boss rotation turned into integer 0.8.9
 
