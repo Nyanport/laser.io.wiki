@@ -30,5 +30,5 @@ Now, check out some of the most common pages!
 ### • Watch evil ads for ages!
 ### • Download the game (I personally hate downloading games)
 ### This means you do:
-### • Have to accept Terms and Conditions (duh duh duh)
+### • Have to accept [T&C](https://github.com/BuggemDeveloper/laser.io/wiki/Terms-and-Conditions) (duh duh duh)
 ### • Play fairly (please don't hack)
