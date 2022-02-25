@@ -1,3 +1,3 @@
 # Are you tired of reading this wiki...
 ## THEN PLAY THE GAME!!
-### Click [here](https://buggemdeveloper.github.io/laser.io/) to play!
+### Click [here](https://nyanport.github.io/laser.io/) to play!
