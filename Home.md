@@ -4,20 +4,20 @@ Hello, do you want to know more about laser.io?
 
 Well, if you do you've gone to the right website!
 
-This site is an **_official_** documentation for laser.io! It includes [easter eggs](https://github.com/BuggemDeveloper/laser.io/wiki/Easter-eggs), [all tanks](https://github.com/BuggemDeveloper/laser.io/wiki/Tanks), [updates](https://github.com/BuggemDeveloper/laser.io/wiki/Updates), and more!
+This site is an **_official_** documentation for laser.io! It includes [easter eggs](https://github.com/nyanport/laser.io/wiki/Easter-eggs), [all tanks](https://github.com/nyanport/laser.io/wiki/Tanks), [updates](https://github.com/nyanport/laser.io/wiki/Updates), and more!
 
 Ok, so the first thing you need to know is laser.io's site isn't actually laser.io.
-It used to be https://openprocessing.org/sketch/1370168, but we have created a more universal link at https://buggemdeveloper.github.io/laser.io/ currently.
+It used to be https://openprocessing.org/sketch/1370168, but we have created a more universal link at https://nyanport.github.io/laser.io/ currently.
 
 Now, check out some of the most common pages!
 
 ## Pages
 
-### • [Easter eggs](https://github.com/BuggemDeveloper/laser.io/wiki/Easter-eggs)
+### • [Easter eggs](https://github.com/nyanport/laser.io/wiki/Easter-eggs)
 
-### • [Tanks](https://github.com/BuggemDeveloper/laser.io/wiki/Tanks)
+### • [Tanks](https://github.com/nyanport/laser.io/wiki/Tanks)
 
-### • [Updates](https://github.com/BuggemDeveloper/laser.io/wiki/Updates)
+### • [Updates](https://github.com/nyanport/laser.io/wiki/Updates)
 
 ## Release date
 
@@ -30,5 +30,5 @@ Now, check out some of the most common pages!
 ### • Watch evil ads for ages!
 ### • Download the game (I personally hate downloading games)
 ### This means you do:
-### • Have to accept [T&C](https://github.com/BuggemDeveloper/laser.io/wiki/Terms-and-Conditions) (duh duh duh)
+### • Have to accept [T&C](https://github.com/nyanport/laser.io/wiki/Terms-and-Conditions) (duh duh duh)
 ### • Play fairly (please don't hack)
