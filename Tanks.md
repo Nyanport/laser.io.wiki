@@ -129,7 +129,7 @@ but it has 1/2 of the health of a basic.
 
 WANTED: Dead or Alive
 
-Wanted for: Causing the memory leak [MemB00](https://github.com/BuggemDeveloper/laser.io/wiki/Bugs-and-Glitches#memb00-memory-leak---089).
+Wanted for: Causing the memory leak [MemB00](https://github.com/nyanport/laser.io/wiki/Bugs-and-Glitches#memb00-memory-leak---089).
 
 Damage: 100
 
@@ -137,4 +137,4 @@ Health: 50
 
 ## The Fallen Basic Bugs
 
-The Fallen Basic is responsible for the major bug (Memory leak) [MemB00](https://github.com/BuggemDeveloper/laser.io/wiki/Bugs-and-Glitches#memb00-memory-leak---089). [MemB00](https://github.com/BuggemDeveloper/laser.io/wiki/Bugs-and-Glitches#memb00-memory-leak---089) made the game get laggier and glitchier the more you played it.
+The Fallen Basic is responsible for the major bug (Memory leak) [MemB00](https://github.com/nyanport/laser.io/wiki/Bugs-and-Glitches#memb00-memory-leak---089). [MemB00](https://github.com/nyanport/laser.io/wiki/Bugs-and-Glitches#memb00-memory-leak---089) made the game get laggier and glitchier the more you played it.
