@@ -1,6 +1,6 @@
 # Updates
 
-For the updated changelog see: https://docs.google.com/document/d/1hxSNQG5IJ24nLYgNUOY40l2HQrnQQ23t0dqeqS9Uz8E/edit
+For the updated changelog see: https://nyanport.github.io/laser.io/changelog
 
 ## Early stage of game (0.1 - 0.8)
 
