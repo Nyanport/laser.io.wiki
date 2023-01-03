@@ -3,6 +3,8 @@
 							
 [Duckbox_boy](https://openprocessing.org/user/302114) (Lincoln Duck)
 
+Benjini THE GREAT (Ben Murdocca)
+
 Devangee
 
 Neelan Ganeshan
@@ -18,7 +20,7 @@ diep.io
 
 CODER: [Max Parry](https://openprocessing.org/user/226208)
 
-DESIGNERS: [Max Parry](https://openprocessing.org/user/226208), Yukiharu Asahi, [Lincoln Duck](https://openprocessing.org/user/302114), Luke Hawkins, Emmanuel Lee
+DESIGNERS: [Max Parry](https://openprocessing.org/user/226208), Yukiharu Asahi, [Lincoln Duck](https://openprocessing.org/user/302114), Luke Hawkins, Emmanuel Lee, Ben Murdocca
 
 ORIGINAL CREATOR AND ORIGINAL IDEA: [Max Parry](https://openprocessing.org/user/226208)
 
