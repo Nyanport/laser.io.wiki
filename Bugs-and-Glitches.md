@@ -63,6 +63,12 @@ If you add spaces between the name of this bug, you'll get a sentence describing
 
 I thought this was going to go on for around 30 minutes but luckily it ended only after 30/10 minutes which is extremely lucky, especially for me.
 
+## S4Df4ce (SS004-MID22) Middle of 2022, exact dates unknown.
+
+OpenProcessing's servers went down for many months. I actually thought it was my program, but it was their server.
+
+We spoke to the manager about this, so he replied and did the classic thing that can fix any computer -- turning it off and on again.
+
 ## MemB00 (Memory Leak) - 0.8.9
 
 MemB00 is the codename for the FIRST memory leak that occured with bosses.
