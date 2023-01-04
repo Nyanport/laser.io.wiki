@@ -5,7 +5,7 @@
 ## Basic
 
 Commonly referred to as "Tank" or "Basic tank", the Basic tank has 100 health and deals a ridiculous 0.1 bullet damage (5 damage to shapes).
-Basic regenerates at an sloth speed of 0.0001 per frame. Therefore it regenerates a TINY amount of health per 5 minutes.
+Basic regenerates at an sloth speed of 0.001 per a 1/100 chance frame. Therefore it regenerates a TINY amount of health per 5 minutes.
 
 Basic was the first tank added to laser.io. It used to be the ONLY TANK in laser.io as of update 0.8.8.
 
@@ -15,7 +15,7 @@ Basic used to be a triangle in the early stage of game but we had to remove it b
 
 Health: 100
 
-Regeneration per frame: 0.0001
+Regeneration per a 1/100 chance every frame: 0.001
 
 Damage: 0.1
 
@@ -40,6 +40,7 @@ The flank was inspired by arras.io's "Flank Guard", which looks the same as flan
 
 Health: 200
 
+Regeneration per a 1/100 chance every frame: 0.1
 
 ### Barrels
 ### Barrel 1 (0 degrees)
@@ -75,6 +76,7 @@ The twin has 2 barrels, each only 2 degrees apart. They both deal 2 damage, and 
 
 Health: 175
 
+Regeneration per a 1/100 chance every frame: 0.2
 
 ### Barrels
 ### Barrel 1 (359 degrees)
@@ -103,7 +105,8 @@ Its a new and improved version of basic with balanced abilities all-round!
 
 Health: 150
 
-Regeneration per frame: 0.0001
+
+Regeneration per a 1/100 chance every frame: 0.05
 
 Damage: 5
 
