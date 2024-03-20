@@ -11,9 +11,17 @@ Neelan Ganeshan
 
 Lachlan Wagner
 
+Benjini THE GREAT (Ben Murdocca)
+
+Eason (Yuchen) Wu
+
+EBHS TCC3 Class of 2024 (playtesting)
+
 All my hearters and views for this project and the followers for this account.
 
 diep.io
+
+**YOU!!!**
 
 # CREATORS
 
