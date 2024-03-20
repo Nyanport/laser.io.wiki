@@ -32,7 +32,7 @@ DESIGNERS: [Max Parry](https://openprocessing.org/user/226208), Yukiharu Asahi, 
 
 ORIGINAL CREATOR AND ORIGINAL IDEA: [Max Parry](https://openprocessing.org/user/226208)
 
-## Owned by Import/Nyanport Studios Productions 2021-2023.
+## Owned by Import/Nyanport Studios Productions 2021-2024.
 
 
 # BORING LEGAL STUFF
